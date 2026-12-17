@@ -1,0 +1,7 @@
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+*.html linguist-detectable=false
+*.cshtml linguist-detectable=false
+
+# shell scripts must keep LF endings to run on Linux agents
+*.sh text eol=lf

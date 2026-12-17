@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net$(PlatformVersionMajor).0</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Title>Adriva Reporting Services Sql Server Extensions</Title>
+    <PackageDescription>Provides Sql Server data source and related extensions.</PackageDescription>    
+    <Version>1</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Adriva.Extensions.Reporting.Abstractions\Adriva.Extensions.Reporting.Abstractions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="$(NugetVersionPrefix).*" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="$(NugetVersionPrefix).*" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="$(NugetVersionPrefix).*" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.*" />
+  </ItemGroup>
+</Project>
